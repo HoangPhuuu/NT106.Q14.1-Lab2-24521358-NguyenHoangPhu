@@ -1,0 +1,15 @@
+=== THONG KE PHONG VE ===
+Phim: Mai
+  Số vé bán: 3
+  Số vé tồn: 12
+  Tỷ lệ bán: 20.00%
+  Doanh thu: 225,000 VND
+  Xếp hạng: 1
+
+Phim: Đào, phở và piano
+  Số vé bán: 3
+  Số vé tồn: 12
+  Tỷ lệ bán: 20.00%
+  Doanh thu: 180,000 VND
+  Xếp hạng: 2
+
